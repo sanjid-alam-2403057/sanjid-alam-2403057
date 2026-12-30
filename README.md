@@ -1,4 +1,4 @@
-# Hi, I'm Sanjid Alam 👋
+# Hi, I'm Sanjid Alam 
 
 **Undergraduate CSE Student at RUET · Aspiring University Educator & Computer Science Researcher**  
 📍 Rajshahi, Bangladesh · 🎓 B.Sc. in Computer Science & Engineering (2nd Year, Even Semester · Roll: `2403057`)
